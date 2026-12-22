@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exo6 Gestion Persons</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<main>
+  <h1>Gestion Persons</h1>
+  <section id="form_container">
+    <form id="create_form">
+      <label>Nom<input id="nom" name="valNom" required></label>
+      <label>Prénom<input id="prenom" name="valPrenom" required></label>
+      <label>Points<input id="points" name="valPoints" type="number" min="0" step="0.01" required></label>
+      <button class="btn-add" type="submit">Ajouter</button>
+      <button class="btn-refresh" type="button" onclick="actualiser()">Actualiser</button>
+    </form>
+  </section>
+  <section id="form_edit_container" hidden>
+    <form id="edit_form">
+      <label>Id<input id="edit_id" readonly></label>
+      <label>Nom<input id="edit_nom" required></label>
+      <label>Prénom<input id="edit_prenom" required></label>
+      <label>Points<input id="edit_points" type="number" min="0" step="0.01" required></label>
+      <button class="btn-add" type="submit">Edit</button>
+      <button class="btn-refresh" type="button" onclick="annulerEdit()">Annuler</button>
+    </form>
+  </section>
+  <table>
+    <thead><tr><th class="col_number">N°</th><th>Nom</th><th>Prénom</th><th class="col_number">Points</th><th class="col_chkbox">Select</th><th class="col_edit">Edit</th></tr></thead>
+    <tbody id="persons_body"></tbody>
+  </table>
+  <footer><span id="line_count">0 ligne(s)</span><span id="total_points">Total point(s) = 0</span></footer>
+  <div class="actions">
+    <button class="btn-console" type="button" onclick="consoleTableau()">Console Tableau</button>
+    <button class="btn-delete" type="button" onclick="deleteRow()">Supprimer</button>
+  </div>
+</main>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

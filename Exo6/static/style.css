@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1000px;
+    margin: 42px auto;
+}
+
+form {
+    display: flex;
+    align-items: end;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+label {
+    display: grid;
+    gap: 5px;
+    font-size: .9rem;
+}
+
+input {
+    padding: 8px;
+}
+
+button {
+    border: 0;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 9px 12px;
+}
+
+.btn-add {
+    background: #16a34a;
+}
+
+.btn-refresh {
+    background: #111827;
+}
+
+.btn-console {
+    background: #b98508;
+}
+
+.btn-delete {
+    background: #dc2626;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th {
+    background: #0784be;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #d7e0e5;
+    padding: 10px;
+    text-align: center;
+}
+
+th:nth-child(2), th:nth-child(3), td:nth-child(2), td:nth-child(3) {
+    text-align: left;
+}
+
+.col_number {
+    width: 9%;
+}
+
+.col_chkbox {
+    width: 8%;
+}
+
+.col_edit {
+    width: 10%;
+}
+
+footer {
+    background: #f0f2f4;
+    display: flex;
+    justify-content: space-between;
+    padding: 11px;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 18px;
+}

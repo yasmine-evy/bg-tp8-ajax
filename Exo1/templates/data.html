@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>Données - Exo1</title>
+</head>
+<body>
+    <main class="page">
+        <h1>Contenu de Persons (Exo 1)</h1>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Nom</th>
+                    <th>Prénom</th>
+                    <th>Points</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for person in persons %}
+                <tr>
+                    <td>{{ loop.index }}</td>
+                    <td>{{ person.nom }}</td>
+                    <td>{{ person.prenom }}</td>
+                    <td>{{ person.points }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </main>
+</body>
+</html>
